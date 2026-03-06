@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+numpy
+opencv-python-headless
+scikit-image
+python-multipart
+pydantic
+scipy
+matplotlib
